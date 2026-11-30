@@ -1,0 +1,3 @@
+image,ref_id,category,uid,kind,origin,edited,final_iou,raw_iou
+vid_000325_frame0000025.jpg,1029,trash_bag,aaa104a30404044cb8fa1b81a91c8d1f8,mask,sam,False,0.8421,0.8421
+vid_000325_frame0000019.jpg,1005,trash_bag,a1a2e27d4f51f4b6bb077cbbf3e2287b1,mask,sam,False,0.8199,0.8199

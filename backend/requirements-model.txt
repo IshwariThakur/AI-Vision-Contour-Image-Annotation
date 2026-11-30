@@ -1,0 +1,4 @@
+# AI assistance (Segment Anything, run locally).
+# torch and torchvision are NOT listed on purpose: keep the PyTorch/CUDA build
+# that already works in your environment (torch >= 2.0).
+segment-anything==1.0

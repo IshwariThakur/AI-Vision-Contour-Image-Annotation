@@ -1,0 +1,93 @@
+{
+ "iou_threshold": 0.5,
+ "images_evaluated": 12,
+ "images_without_reference": 0,
+ "final_reviewed": {
+  "overall": {
+   "tp": 2,
+   "fp": 6,
+   "fn": 12,
+   "precision": 0.25,
+   "recall": 0.14285714285714285,
+   "f1": 0.18181818181818182
+  },
+  "per_category": {
+   "animal_etc": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0
+   },
+   "plant": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "rov": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.6666666666666666,
+    "recall": 0.5,
+    "f1": 0.5714285714285714
+   },
+   "trash_bag": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "trash_clothing": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0
+   },
+   "trash_rope": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "trash_tarp": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "trash_unknown_instance": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "matched_mean_iou": 0.7643
+ },
+ "raw_model_output": {
+  "note": "Accepted SAM suggestions exactly as produced, matched to the same references. Rejected and superseded suggestions are counted under suggestion_outcomes.",
+  "matched_mean_iou": null,
+  "precision_of_accepted_raw_masks": null
+ },
+ "raw_vs_final_on_same_objects": {
+  "n": 0,
+  "mean_raw_iou": null,
+  "mean_final_iou": null
+ },
+ "suggestion_outcomes": {}
+}

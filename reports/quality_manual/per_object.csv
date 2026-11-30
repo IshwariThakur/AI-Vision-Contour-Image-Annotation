@@ -1,0 +1,3 @@
+image,ref_id,category,uid,kind,origin,edited,final_iou,raw_iou
+vid_000309_frame0000012.jpg,5638,rov,ae3859361c95e42888e60b1e98accf796,bbox,manual,False,0.78,
+vid_000322_frame0000002.jpg,4239,rov,ae4a5b154c288423484a27ebbd47de83c,bbox,manual,False,0.7487,

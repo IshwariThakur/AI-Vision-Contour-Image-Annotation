@@ -1,0 +1,622 @@
+{
+ "protocol": "Simulated user prompts placed from reference masks (interior point, reference box, corrective clicks). Assisted segmentation, not automatic detection.",
+ "model": "SAM vit_b",
+ "checkpoint": "sam_vit_b_01ec64.pth sha256:ec2df6273261",
+ "device": "cpu",
+ "machine": "Windows-10-10.0.26300-SP0",
+ "coco": [
+  "C:\\AI Vision\\Project\\datasets\\trashcan\\dataset\\instance_version\\instances_train_trashcan.json",
+  "C:\\AI Vision\\Project\\datasets\\trashcan\\dataset\\instance_version\\instances_val_trashcan.json"
+ ],
+ "split": "test",
+ "images": 50,
+ "seed": 42,
+ "box_jitter": 0.1,
+ "objects_evaluated": 102,
+ "skipped": {},
+ "runtime_s": 789.8,
+ "timing_ms": {
+  "image_encoder": {
+   "raw": {
+    "n": 49,
+    "mean": 7365.6755,
+    "median": 7115.0,
+    "std": 1520.0563
+   },
+   "enhanced": {
+    "n": 49,
+    "mean": 7196.1204,
+    "median": 7172.6,
+    "std": 1152.3835
+   }
+  },
+  "prompt_decoder": {
+   "n": 1224,
+   "mean": 55.5686,
+   "median": 51.7,
+   "std": 19.8822
+  }
+ },
+ "iou": {
+  "box/enhanced": {
+   "n": 102,
+   "mean": 0.6718,
+   "median": 0.7135,
+   "std": 0.196
+  },
+  "box/raw": {
+   "n": 102,
+   "mean": 0.6547,
+   "median": 0.6847,
+   "std": 0.201
+  },
+  "point/enhanced": {
+   "n": 102,
+   "mean": 0.4465,
+   "median": 0.454,
+   "std": 0.3025
+  },
+  "point/raw": {
+   "n": 102,
+   "mean": 0.4722,
+   "median": 0.502,
+   "std": 0.2917
+  }
+ },
+ "dice": {
+  "box/enhanced": {
+   "n": 102,
+   "mean": 0.7847,
+   "median": 0.8328,
+   "std": 0.1647
+  },
+  "box/raw": {
+   "n": 102,
+   "mean": 0.7711,
+   "median": 0.8128,
+   "std": 0.1689
+  },
+  "point/enhanced": {
+   "n": 102,
+   "mean": 0.5526,
+   "median": 0.6243,
+   "std": 0.3133
+  },
+  "point/raw": {
+   "n": 102,
+   "mean": 0.5831,
+   "median": 0.6684,
+   "std": 0.2983
+  }
+ },
+ "iou_by_category": {
+  "box/enhanced": {
+   "animal_crab": {
+    "n": 2,
+    "mean": 0.7657,
+    "median": 0.7657,
+    "std": 0.003
+   },
+   "animal_eel": {
+    "n": 4,
+    "mean": 0.6074,
+    "median": 0.6293,
+    "std": 0.084
+   },
+   "animal_etc": {
+    "n": 3,
+    "mean": 0.7014,
+    "median": 0.7573,
+    "std": 0.0886
+   },
+   "animal_fish": {
+    "n": 5,
+    "mean": 0.6084,
+    "median": 0.6087,
+    "std": 0.079
+   },
+   "animal_starfish": {
+    "n": 15,
+    "mean": 0.383,
+    "median": 0.3845,
+    "std": 0.077
+   },
+   "plant": {
+    "n": 5,
+    "mean": 0.653,
+    "median": 0.6854,
+    "std": 0.1838
+   },
+   "rov": {
+    "n": 25,
+    "mean": 0.6937,
+    "median": 0.7595,
+    "std": 0.2292
+   },
+   "trash_bag": {
+    "n": 3,
+    "mean": 0.6854,
+    "median": 0.6167,
+    "std": 0.1078
+   },
+   "trash_branch": {
+    "n": 8,
+    "mean": 0.8211,
+    "median": 0.8297,
+    "std": 0.054
+   },
+   "trash_can": {
+    "n": 6,
+    "mean": 0.777,
+    "median": 0.8376,
+    "std": 0.1351
+   },
+   "trash_container": {
+    "n": 2,
+    "mean": 0.8527,
+    "median": 0.8527,
+    "std": 0.0209
+   },
+   "trash_cup": {
+    "n": 1,
+    "mean": 0.9025,
+    "median": 0.9025,
+    "std": 0.0
+   },
+   "trash_net": {
+    "n": 1,
+    "mean": 0.486,
+    "median": 0.486,
+    "std": 0.0
+   },
+   "trash_pipe": {
+    "n": 2,
+    "mean": 0.706,
+    "median": 0.706,
+    "std": 0.0171
+   },
+   "trash_snack_wrapper": {
+    "n": 1,
+    "mean": 0.7694,
+    "median": 0.7694,
+    "std": 0.0
+   },
+   "trash_unknown_instance": {
+    "n": 18,
+    "mean": 0.7646,
+    "median": 0.7738,
+    "std": 0.1058
+   },
+   "trash_wreckage": {
+    "n": 1,
+    "mean": 0.736,
+    "median": 0.736,
+    "std": 0.0
+   }
+  },
+  "box/raw": {
+   "animal_crab": {
+    "n": 2,
+    "mean": 0.7131,
+    "median": 0.7131,
+    "std": 0.0071
+   },
+   "animal_eel": {
+    "n": 4,
+    "mean": 0.5723,
+    "median": 0.5754,
+    "std": 0.0713
+   },
+   "animal_etc": {
+    "n": 3,
+    "mean": 0.742,
+    "median": 0.7588,
+    "std": 0.0351
+   },
+   "animal_fish": {
+    "n": 5,
+    "mean": 0.5944,
+    "median": 0.594,
+    "std": 0.077
+   },
+   "animal_starfish": {
+    "n": 15,
+    "mean": 0.3712,
+    "median": 0.3638,
+    "std": 0.0848
+   },
+   "plant": {
+    "n": 5,
+    "mean": 0.6147,
+    "median": 0.6109,
+    "std": 0.1893
+   },
+   "rov": {
+    "n": 25,
+    "mean": 0.7134,
+    "median": 0.7691,
+    "std": 0.2137
+   },
+   "trash_bag": {
+    "n": 3,
+    "mean": 0.6033,
+    "median": 0.5907,
+    "std": 0.0321
+   },
+   "trash_branch": {
+    "n": 8,
+    "mean": 0.7989,
+    "median": 0.819,
+    "std": 0.081
+   },
+   "trash_can": {
+    "n": 6,
+    "mean": 0.7738,
+    "median": 0.8375,
+    "std": 0.1262
+   },
+   "trash_container": {
+    "n": 2,
+    "mean": 0.8694,
+    "median": 0.8694,
+    "std": 0.0083
+   },
+   "trash_cup": {
+    "n": 1,
+    "mean": 0.9124,
+    "median": 0.9124,
+    "std": 0.0
+   },
+   "trash_net": {
+    "n": 1,
+    "mean": 0.0782,
+    "median": 0.0782,
+    "std": 0.0
+   },
+   "trash_pipe": {
+    "n": 2,
+    "mean": 0.6896,
+    "median": 0.6896,
+    "std": 0.0384
+   },
+   "trash_snack_wrapper": {
+    "n": 1,
+    "mean": 0.7425,
+    "median": 0.7425,
+    "std": 0.0
+   },
+   "trash_unknown_instance": {
+    "n": 18,
+    "mean": 0.7237,
+    "median": 0.7201,
+    "std": 0.121
+   },
+   "trash_wreckage": {
+    "n": 1,
+    "mean": 0.6696,
+    "median": 0.6696,
+    "std": 0.0
+   }
+  },
+  "point/enhanced": {
+   "animal_crab": {
+    "n": 2,
+    "mean": 0.5317,
+    "median": 0.5317,
+    "std": 0.2294
+   },
+   "animal_eel": {
+    "n": 4,
+    "mean": 0.4817,
+    "median": 0.5786,
+    "std": 0.2176
+   },
+   "animal_etc": {
+    "n": 3,
+    "mean": 0.505,
+    "median": 0.7444,
+    "std": 0.3495
+   },
+   "animal_fish": {
+    "n": 5,
+    "mean": 0.5038,
+    "median": 0.5272,
+    "std": 0.1195
+   },
+   "animal_starfish": {
+    "n": 15,
+    "mean": 0.1501,
+    "median": 0.1234,
+    "std": 0.105
+   },
+   "plant": {
+    "n": 5,
+    "mean": 0.5637,
+    "median": 0.4724,
+    "std": 0.2206
+   },
+   "rov": {
+    "n": 25,
+    "mean": 0.4103,
+    "median": 0.4925,
+    "std": 0.3314
+   },
+   "trash_bag": {
+    "n": 3,
+    "mean": 0.4432,
+    "median": 0.6021,
+    "std": 0.2386
+   },
+   "trash_branch": {
+    "n": 8,
+    "mean": 0.7274,
+    "median": 0.7985,
+    "std": 0.1679
+   },
+   "trash_can": {
+    "n": 6,
+    "mean": 0.5684,
+    "median": 0.5624,
+    "std": 0.2318
+   },
+   "trash_container": {
+    "n": 2,
+    "mean": 0.8691,
+    "median": 0.8691,
+    "std": 0.0016
+   },
+   "trash_cup": {
+    "n": 1,
+    "mean": 0.9066,
+    "median": 0.9066,
+    "std": 0.0
+   },
+   "trash_net": {
+    "n": 1,
+    "mean": 0.0583,
+    "median": 0.0583,
+    "std": 0.0
+   },
+   "trash_pipe": {
+    "n": 2,
+    "mean": 0.6239,
+    "median": 0.6239,
+    "std": 0.0462
+   },
+   "trash_snack_wrapper": {
+    "n": 1,
+    "mean": 0.1886,
+    "median": 0.1886,
+    "std": 0.0
+   },
+   "trash_unknown_instance": {
+    "n": 18,
+    "mean": 0.4701,
+    "median": 0.5243,
+    "std": 0.2892
+   },
+   "trash_wreckage": {
+    "n": 1,
+    "mean": 0.0285,
+    "median": 0.0285,
+    "std": 0.0
+   }
+  },
+  "point/raw": {
+   "animal_crab": {
+    "n": 2,
+    "mean": 0.5321,
+    "median": 0.5321,
+    "std": 0.1718
+   },
+   "animal_eel": {
+    "n": 4,
+    "mean": 0.5287,
+    "median": 0.5226,
+    "std": 0.0738
+   },
+   "animal_etc": {
+    "n": 3,
+    "mean": 0.7094,
+    "median": 0.7526,
+    "std": 0.0735
+   },
+   "animal_fish": {
+    "n": 5,
+    "mean": 0.4794,
+    "median": 0.5118,
+    "std": 0.1259
+   },
+   "animal_starfish": {
+    "n": 15,
+    "mean": 0.1491,
+    "median": 0.1191,
+    "std": 0.1104
+   },
+   "plant": {
+    "n": 5,
+    "mean": 0.5747,
+    "median": 0.6127,
+    "std": 0.2783
+   },
+   "rov": {
+    "n": 25,
+    "mean": 0.4307,
+    "median": 0.4923,
+    "std": 0.3244
+   },
+   "trash_bag": {
+    "n": 3,
+    "mean": 0.4313,
+    "median": 0.5827,
+    "std": 0.2361
+   },
+   "trash_branch": {
+    "n": 8,
+    "mean": 0.7047,
+    "median": 0.7945,
+    "std": 0.1937
+   },
+   "trash_can": {
+    "n": 6,
+    "mean": 0.5677,
+    "median": 0.5438,
+    "std": 0.2133
+   },
+   "trash_container": {
+    "n": 2,
+    "mean": 0.8719,
+    "median": 0.8719,
+    "std": 0.0083
+   },
+   "trash_cup": {
+    "n": 1,
+    "mean": 0.9114,
+    "median": 0.9114,
+    "std": 0.0
+   },
+   "trash_net": {
+    "n": 1,
+    "mean": 0.0577,
+    "median": 0.0577,
+    "std": 0.0
+   },
+   "trash_pipe": {
+    "n": 2,
+    "mean": 0.6307,
+    "median": 0.6307,
+    "std": 0.0002
+   },
+   "trash_snack_wrapper": {
+    "n": 1,
+    "mean": 0.1758,
+    "median": 0.1758,
+    "std": 0.0
+   },
+   "trash_unknown_instance": {
+    "n": 18,
+    "mean": 0.5594,
+    "median": 0.6126,
+    "std": 0.2423
+   },
+   "trash_wreckage": {
+    "n": 1,
+    "mean": 0.0234,
+    "median": 0.0234,
+    "std": 0.0
+   }
+  }
+ },
+ "iou_by_size": {
+  "box/enhanced": {
+   "large": {
+    "n": 20,
+    "mean": 0.6393,
+    "median": 0.6775,
+    "std": 0.212
+   },
+   "medium": {
+    "n": 42,
+    "mean": 0.7607,
+    "median": 0.77,
+    "std": 0.1412
+   },
+   "small": {
+    "n": 40,
+    "mean": 0.5946,
+    "median": 0.6092,
+    "std": 0.1993
+   }
+  },
+  "box/raw": {
+   "large": {
+    "n": 20,
+    "mean": 0.6375,
+    "median": 0.6726,
+    "std": 0.2042
+   },
+   "medium": {
+    "n": 42,
+    "mean": 0.7392,
+    "median": 0.7716,
+    "std": 0.1641
+   },
+   "small": {
+    "n": 40,
+    "mean": 0.5746,
+    "median": 0.5767,
+    "std": 0.1997
+   }
+  },
+  "point/enhanced": {
+   "large": {
+    "n": 20,
+    "mean": 0.2667,
+    "median": 0.1201,
+    "std": 0.2642
+   },
+   "medium": {
+    "n": 42,
+    "mean": 0.5329,
+    "median": 0.5899,
+    "std": 0.2941
+   },
+   "small": {
+    "n": 40,
+    "mean": 0.4456,
+    "median": 0.4037,
+    "std": 0.2893
+   }
+  },
+  "point/raw": {
+   "large": {
+    "n": 20,
+    "mean": 0.3957,
+    "median": 0.4535,
+    "std": 0.2873
+   },
+   "medium": {
+    "n": 42,
+    "mean": 0.5381,
+    "median": 0.6307,
+    "std": 0.2913
+   },
+   "small": {
+    "n": 40,
+    "mean": 0.4412,
+    "median": 0.438,
+    "std": 0.2796
+   }
+  }
+ },
+ "clicks": {
+  "raw": {
+   "max_clicks": 5,
+   "mean_noc85": 4.069,
+   "mean_noc90": 4.559,
+   "reached85": 0.3431,
+   "reached90": 0.1961,
+   "mean_iou_after_click": [
+    0.4722,
+    0.6119,
+    0.6634,
+    0.7103,
+    0.7427
+   ]
+  },
+  "enhanced": {
+   "max_clicks": 5,
+   "mean_noc85": 3.961,
+   "mean_noc90": 4.569,
+   "reached85": 0.3824,
+   "reached90": 0.1961,
+   "mean_iou_after_click": [
+    0.4465,
+    0.6112,
+    0.6759,
+    0.7253,
+    0.756
+   ]
+  }
+ }
+}

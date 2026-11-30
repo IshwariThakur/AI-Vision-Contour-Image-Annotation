@@ -1,0 +1,74 @@
+{
+ "11": {
+  "project": "Study manual",
+  "app_object_kinds": {
+   "bbox": 8
+  },
+  "reference_objects": 14,
+  "app_objects": 8,
+  "found_any_label": 5,
+  "class_aware": {
+   "tp": 2,
+   "fp": 6,
+   "fn": 12,
+   "precision": 0.25,
+   "recall": 0.14285714285714285,
+   "f1": 0.18181818181818182
+  },
+  "matched_mean_box_iou": 0.7643
+ },
+ "12": {
+  "project": "Study assisted",
+  "app_object_kinds": {
+   "mask": 13
+  },
+  "reference_objects": 14,
+  "app_objects": 13,
+  "found_any_label": 9,
+  "class_aware": {
+   "tp": 7,
+   "fp": 6,
+   "fn": 7,
+   "precision": 0.5384615384615384,
+   "recall": 0.5,
+   "f1": 0.5185185185185185
+  },
+  "matched_mean_box_iou": 0.8579
+ },
+ "13": {
+  "project": "Study 2 manual",
+  "app_object_kinds": {
+   "polygon": 12
+  },
+  "reference_objects": 12,
+  "app_objects": 12,
+  "found_any_label": 6,
+  "class_aware": {
+   "tp": 0,
+   "fp": 12,
+   "fn": 12,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "matched_mean_box_iou": null
+ },
+ "14": {
+  "project": "Study 2 assisted",
+  "app_object_kinds": {
+   "mask": 11
+  },
+  "reference_objects": 12,
+  "app_objects": 11,
+  "found_any_label": 11,
+  "class_aware": {
+   "tp": 2,
+   "fp": 9,
+   "fn": 10,
+   "precision": 0.18181818181818182,
+   "recall": 0.16666666666666666,
+   "f1": 0.17391304347826086
+  },
+  "matched_mean_box_iou": 0.8814
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "model": "IDEA-Research/grounding-dino-tiny",
+ "version": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+ "device": "cpu",
+ "images": 50,
+ "categories": 22,
+ "queries": {
+  "animal_crab": "animal crab",
+  "animal_eel": "animal eel",
+  "animal_etc": "animal etc",
+  "animal_fish": "animal fish",
+  "animal_shells": "animal shells",
+  "animal_starfish": "animal starfish",
+  "plant": "plant",
+  "rov": "rov",
+  "trash_bag": "trash bag",
+  "trash_bottle": "trash bottle",
+  "trash_branch": "trash branch",
+  "trash_can": "trash can",
+  "trash_clothing": "trash clothing",
+  "trash_container": "trash container",
+  "trash_cup": "trash cup",
+  "trash_net": "trash net",
+  "trash_pipe": "trash pipe",
+  "trash_rope": "trash rope",
+  "trash_snack_wrapper": "trash snack wrapper",
+  "trash_tarp": "trash tarp",
+  "trash_unknown_instance": "trash unknown instance",
+  "trash_wreckage": "trash wreckage"
+ },
+ "min_score": 0.05,
+ "threshold": 0.3,
+ "map50_mean_over_categories": 0.0687481464990289,
+ "overall": {
+  "references": 91,
+  "ap50": 0.03340911190288537,
+  "precision@0.3": 0.11578947368421053,
+  "recall@0.3": 0.12087912087912088,
+  "mean_iou_correct": 0.6714837354458393,
+  "boxes_above_threshold": 95
+ },
+ "per_category": {
+  "animal_crab": {
+   "references": 2,
+   "ap50": 0.25,
+   "precision@0.3": 0.3333333333333333,
+   "recall@0.3": 0.5,
+   "mean_iou_correct": 0.9410954639818474,
+   "boxes_above_threshold": 3
+  },
+  "animal_eel": {
+   "references": 1,
+   "ap50": 0.0,
+   "precision@0.3": null,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 0
+  },
+  "animal_etc": {
+   "references": 1,
+   "ap50": 0.0,
+   "precision@0.3": null,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 0
+  },
+  "animal_fish": {
+   "references": 5,
+   "ap50": 0.11171717171717171,
+   "precision@0.3": 0.16666666666666666,
+   "recall@0.3": 0.4,
+   "mean_iou_correct": 0.6134401111078424,
+   "boxes_above_threshold": 12
+  },
+  "animal_shells": {
+   "references": 0,
+   "ap50": null,
+   "precision@0.3": 0.0,
+   "recall@0.3": null,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 1
+  },
+  "animal_starfish": {
+   "references": 25,
+   "ap50": 0.3461166769589446,
+   "precision@0.3": 0.5,
+   "recall@0.3": 0.24,
+   "mean_iou_correct": 0.7069941773454722,
+   "boxes_above_threshold": 12
+  },
+  "plant": {
+   "references": 7,
+   "ap50": 0.14285714285714285,
+   "precision@0.3": null,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": 0.6073349255606223,
+   "boxes_above_threshold": 0
+  },
+  "rov": {
+   "references": 11,
+   "ap50": 0.0,
+   "precision@0.3": 0.0,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 3
+  },
+  "trash_bag": {
+   "references": 2,
+   "ap50": 0.0,
+   "precision@0.3": 0.0,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 1
+  },
+  "trash_bottle": {
+   "references": 0,
+   "ap50": null,
+   "precision@0.3": 0.0,
+   "recall@0.3": null,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 3
+  },
+  "trash_branch": {
+   "references": 1,
+   "ap50": 0.0,
+   "precision@0.3": 0.0,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 4
+  },
+  "trash_can": {
+   "references": 7,
+   "ap50": 0.05714285714285714,
+   "precision@0.3": 0.125,
+   "recall@0.3": 0.14285714285714285,
+   "mean_iou_correct": 0.5670836112664679,
+   "boxes_above_threshold": 8
+  },
+  "trash_clothing": {
+   "references": 0,
+   "ap50": null,
+   "precision@0.3": null,
+   "recall@0.3": null,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 0
+  },
+  "trash_container": {
+   "references": 8,
+   "ap50": 0.1607142857142857,
+   "precision@0.3": 0.2,
+   "recall@0.3": 0.125,
+   "mean_iou_correct": 0.600795256838166,
+   "boxes_above_threshold": 5
+  },
+  "trash_cup": {
+   "references": 1,
+   "ap50": 0.0,
+   "precision@0.3": 0.0,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 6
+  },
+  "trash_net": {
+   "references": 0,
+   "ap50": null,
+   "precision@0.3": 0.0,
+   "recall@0.3": null,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 1
+  },
+  "trash_pipe": {
+   "references": 0,
+   "ap50": null,
+   "precision@0.3": 0.0,
+   "recall@0.3": null,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 5
+  },
+  "trash_rope": {
+   "references": 3,
+   "ap50": 0.02574845072881208,
+   "precision@0.3": 0.0,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": 0.6438957500061651,
+   "boxes_above_threshold": 2
+  },
+  "trash_snack_wrapper": {
+   "references": 1,
+   "ap50": 0.0,
+   "precision@0.3": 0.0,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 10
+  },
+  "trash_tarp": {
+   "references": 1,
+   "ap50": 0.0,
+   "precision@0.3": null,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 0
+  },
+  "trash_unknown_instance": {
+   "references": 15,
+   "ap50": 0.0056737588652482265,
+   "precision@0.3": 0.0,
+   "recall@0.3": 0.0,
+   "mean_iou_correct": 0.6348155888999524,
+   "boxes_above_threshold": 16
+  },
+  "trash_wreckage": {
+   "references": 0,
+   "ap50": null,
+   "precision@0.3": 0.0,
+   "recall@0.3": null,
+   "mean_iou_correct": null,
+   "boxes_above_threshold": 3
+  }
+ },
+ "skipped": {},
+ "detector_ms_per_image": {
+  "mean": 15982.501443999354,
+  "median": 15262.942000001203
+ },
+ "coco": [
+  "C:\\AI Vision\\Project\\datasets\\trashcan\\dataset\\instance_version\\instances_train_trashcan.json",
+  "C:\\AI Vision\\Project\\datasets\\trashcan\\dataset\\instance_version\\instances_val_trashcan.json"
+ ],
+ "split": "test",
+ "limit_images": 50,
+ "seed": 42
+}

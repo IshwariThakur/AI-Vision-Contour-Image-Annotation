@@ -1,0 +1,12 @@
+vid_000310_frame0000018.jpg
+vid_000034_frame0000012.jpg
+vid_000258_frame0000019.jpg
+vid_000309_frame0000056.jpg
+vid_000283_frame0000007.jpg
+vid_000319_frame0000032.jpg
+vid_000319_frame0000028.jpg
+vid_000034_frame0000017.jpg
+vid_000258_frame0000006.jpg
+vid_000309_frame0000012.jpg
+vid_000322_frame0000002.jpg
+vid_000283_frame0000072.jpg

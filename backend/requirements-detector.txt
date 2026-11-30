@@ -1,0 +1,4 @@
+# Optional: Grounding DINO open-vocabulary detector (run locally via transformers).
+# torch is NOT listed: keep the PyTorch build that already works for SAM.
+# Do a dry run first: pip install --dry-run -r requirements-detector.txt
+transformers>=4.40,<6

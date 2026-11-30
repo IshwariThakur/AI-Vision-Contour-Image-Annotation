@@ -1,0 +1,83 @@
+{
+ "11": {
+  "name": "Study manual",
+  "modes": [
+   "manual"
+  ],
+  "images": 12,
+  "app_objects": {
+   "other_label": 3,
+   "loose_outline": 3,
+   "match": 2
+  },
+  "app_object_kinds": {
+   "bbox": 8
+  },
+  "reference_objects": {
+   "missed": 5,
+   "other_label": 3,
+   "loose_outline": 3,
+   "other_overlap": 1,
+   "match": 2
+  }
+ },
+ "12": {
+  "name": "Study assisted",
+  "modes": [
+   "assisted"
+  ],
+  "images": 12,
+  "app_objects": {
+   "match": 9,
+   "loose_outline": 2,
+   "other_label": 2
+  },
+  "app_object_kinds": {
+   "mask": 13
+  },
+  "reference_objects": {
+   "match": 9,
+   "missed": 3,
+   "other_label": 2
+  }
+ },
+ "13": {
+  "name": "Study 2 manual",
+  "modes": [
+   "manual"
+  ],
+  "images": 12,
+  "app_objects": {
+   "other_label": 5,
+   "not_in_reference": 3,
+   "other_overlap": 4
+  },
+  "app_object_kinds": {
+   "polygon": 12
+  },
+  "reference_objects": {
+   "other_label": 5,
+   "missed": 3,
+   "other_overlap": 4
+  }
+ },
+ "14": {
+  "name": "Study 2 assisted",
+  "modes": [
+   "assisted"
+  ],
+  "images": 12,
+  "app_objects": {
+   "other_label": 9,
+   "match": 2
+  },
+  "app_object_kinds": {
+   "mask": 11
+  },
+  "reference_objects": {
+   "other_label": 9,
+   "missed": 1,
+   "match": 2
+  }
+ }
+}

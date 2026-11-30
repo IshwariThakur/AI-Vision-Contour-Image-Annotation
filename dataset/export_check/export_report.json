@@ -1,0 +1,17 @@
+{
+ "format": "coco",
+ "created": "2026-11-30T12:57:21.157999+00:00",
+ "only_done": true,
+ "images": {
+  "unsplit": 6
+ },
+ "objects": 10,
+ "objects_by_kind": {
+  "bbox": 0,
+  "polygon": 2,
+  "mask": 8
+ },
+ "notes": [
+  "6 image(s) have no split and are in 'unsplit'."
+ ]
+}

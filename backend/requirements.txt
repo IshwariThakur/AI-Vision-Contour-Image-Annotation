@@ -1,0 +1,12 @@
+# Web app. Ranges are deliberately loose so installing them into an existing
+# kernel (e.g. DataLab with PyTorch/CUDA) does not downgrade numpy or torch.
+# Versions this project was tested with are in TESTED_VERSIONS.md.
+fastapi>=0.110,<1
+uvicorn>=0.29
+python-multipart>=0.0.9
+pydantic>=2.5,<3
+numpy>=1.24
+Pillow>=10
+pycocotools>=2.0.7
+# OpenCV: skip this line if `python -c "import cv2"` already works in your kernel
+opencv-python-headless>=4.8

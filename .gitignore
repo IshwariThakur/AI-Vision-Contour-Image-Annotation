@@ -1,0 +1,28 @@
+# data and model files stay out of git
+data/
+datasets/
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# node
+node_modules/
+# frontend/dist is committed: the built UI lets `python run.py` start without Node.js
+
+.env
+.DS_Store
+weights/
+e2e_out/
+import_report_*.json
+
+# test-only tiny model (random weights), rebuilt on demand
+backend/tests/.tiny-grounding-dino/
+docker-data/

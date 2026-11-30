@@ -1,0 +1,10 @@
+image,ref_id,category,uid,kind,origin,edited,final_iou,raw_iou
+vid_000166_frame0000007.jpg,8461,rov,aa97e1425f8934f6ebd5603f671892c59,mask,sam,False,0.601,0.601
+vid_000168_frame0000013.jpg,8778,rov,a4aaf90be698748908327ac451b398991,mask,sam,False,0.9289,0.9289
+vid_000083_frame0000008.jpg,8284,trash_container,ad6dc2896d69a4bd68cce8bc8abc5ad44,mask,sam,False,0.8275,0.8275
+vid_000422_frame0000003.jpg,1844,animal_etc,aa6e567fdef824507ad225ce15d73977a,mask,sam,False,0.8744,0.8744
+vid_000166_frame0000008.jpg,557,rov,a3ce750e65bc74cdaa218b2c106e671e2,mask,sam,False,0.5992,0.5992
+vid_000163_frame0000012.jpg,2435,trash_bag,a07501d1ba5ff4995914af9f71e6967d8,mask,sam,False,0.7961,0.7961
+vid_000422_frame0000004.jpg,8656,animal_etc,ac962acae5f53431bb35643cf05dfef4a,mask,sam,False,0.8869,0.8869
+vid_000168_frame0000006.jpg,3032,rov,a5f35422726394bf99ba5c41cc06ddf4b,mask,sam,False,0.8927,0.8927
+vid_000083_frame0000004.jpg,11525,trash_container,a6d239ecaeb884091b490935a8e41dcf1,mask,sam,False,0.7737,0.7737

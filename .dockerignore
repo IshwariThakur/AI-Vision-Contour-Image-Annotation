@@ -1,0 +1,13 @@
+.git
+.venv
+venv
+data
+docker-data
+weights
+datasets
+reports
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+backend/tests
+*.zip

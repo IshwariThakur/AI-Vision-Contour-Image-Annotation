@@ -1,0 +1,78 @@
+{
+ "split": "test",
+ "seed": 0,
+ "trials": 3000,
+ "per_set": 12,
+ "per_video": 2,
+ "objects_per_image": [
+  1,
+  4
+ ],
+ "images_in_split": 1080,
+ "filtered_out": {
+  "video already in the app (practice)": 661,
+  "not 1-4 objects": 27
+ },
+ "excluded_videos": [
+  "vid_000021",
+  "vid_000025",
+  "vid_000047",
+  "vid_000054",
+  "vid_000073",
+  "vid_000076",
+  "vid_000080",
+  "vid_000090",
+  "vid_000106",
+  "vid_000126",
+  "vid_000140",
+  "vid_000157",
+  "vid_000203",
+  "vid_000265",
+  "vid_000269",
+  "vid_000282",
+  "vid_000290",
+  "vid_000306",
+  "vid_000333",
+  "vid_000340",
+  "vid_000343",
+  "vid_000364",
+  "vid_000430",
+  "vid_000443",
+  "vid_000445",
+  "vid_000531"
+ ],
+ "candidate_images": 392,
+ "candidate_videos": 33,
+ "difference_score": 10.354,
+ "shared_videos": 0,
+ "set_A": {
+  "images": 12,
+  "videos": 7,
+  "objects": 14,
+  "categories": {
+   "plant": 2,
+   "rov": 4,
+   "trash_bag": 2,
+   "trash_rope": 2,
+   "trash_tarp": 2,
+   "trash_unknown_instance": 2
+  },
+  "median_object_area_px": 6709.3098116109195,
+  "small_objects_lt_32x32": 3
+ },
+ "set_B": {
+  "images": 12,
+  "videos": 6,
+  "objects": 14,
+  "categories": {
+   "animal_etc": 2,
+   "plant": 2,
+   "rov": 4,
+   "trash_bag": 2,
+   "trash_container": 2,
+   "trash_unknown_instance": 2
+  },
+  "median_object_area_px": 3724.606870434449,
+  "small_objects_lt_32x32": 3
+ }
+}

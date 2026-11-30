@@ -1,0 +1,13 @@
+# One command:  docker compose up      (first time: builds the image; after code changes: docker compose up --build)
+# Stop with Ctrl+C, then: docker compose down
+# Open http://localhost:8000
+services:
+  contour:
+    build: .
+    image: contour-annotation
+    ports:
+      - "127.0.0.1:8000:8000"     # only this computer can open the app (it has no login)
+    volumes:
+      - ./docker-data:/data       # projects, images, database (kept between runs; separate from ./data)
+      - ./weights:/weights        # SAM checkpoint (downloaded here on the first start if missing)
+    restart: "no"
